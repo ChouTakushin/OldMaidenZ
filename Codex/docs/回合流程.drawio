@@ -1,0 +1,193 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="ページ1" id="yznkwohEsvCGV3YpCgSe">
+    <mxGraphModel dx="2488" dy="1013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-1" target="PFJF_Lcr2Q0EvjJkki5j-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-1" value="回合开始" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="30" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-4" target="PFJF_Lcr2Q0EvjJkki5j-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-4" value="等待玩家行动" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-6" target="PFJF_Lcr2Q0EvjJkki5j-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-6" target="PFJF_Lcr2Q0EvjJkki5j-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-6" value="玩家行动确定" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="270" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-8" target="PFJF_Lcr2Q0EvjJkki5j-17" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-8" value="效果发动" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="380" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-10" target="PFJF_Lcr2Q0EvjJkki5j-54" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-10" value="移牌（配对判定区）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="380" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-12" value="使用道具" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="320" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-13" value="打出对子" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="30" y="260" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-15" target="PFJF_Lcr2Q0EvjJkki5j-23" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-15" value="移牌（配对判定区）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-150" y="380" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-17" target="PFJF_Lcr2Q0EvjJkki5j-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-17" value="等待玩家行动" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="500" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-19" target="PFJF_Lcr2Q0EvjJkki5j-21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-19" value="玩家&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;行动确定&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="620" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-21" target="PFJF_Lcr2Q0EvjJkki5j-43" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-21" value="效果执行" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="740" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-52" target="PFJF_Lcr2Q0EvjJkki5j-8" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="640" />
+              <mxPoint x="30" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-23" target="PFJF_Lcr2Q0EvjJkki5j-52" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-90" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-23" value="配对判定&lt;div&gt;（一定成功）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-150" y="500" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-25" target="PFJF_Lcr2Q0EvjJkki5j-43" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-90" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-25" value="移牌（墓地）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-150" y="740" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-27" value="有效果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="600" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-28" value="无效果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-150" y="670" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-55" target="PFJF_Lcr2Q0EvjJkki5j-8" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="640" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="280" y="635" />
+              <mxPoint x="280" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" target="PFJF_Lcr2Q0EvjJkki5j-41" edge="1" source="PFJF_Lcr2Q0EvjJkki5j-55">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="660" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-54" target="PFJF_Lcr2Q0EvjJkki5j-36" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="540" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-36" target="PFJF_Lcr2Q0EvjJkki5j-43" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-36" value="移牌（自己手牌）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="540" y="620" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-39" value="有效果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="280" y="600" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-40" value="无效果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="340" y="660" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-41" target="PFJF_Lcr2Q0EvjJkki5j-43" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-41" value="移牌（墓地）" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="740" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-43" target="PFJF_Lcr2Q0EvjJkki5j-45" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-43" value="行动结束" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="860" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-45" value="回合结束" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="980" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-52" target="PFJF_Lcr2Q0EvjJkki5j-25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-52" value="有无效果" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-160" y="615" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-54" target="PFJF_Lcr2Q0EvjJkki5j-55" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-54" value="配对判定" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="500" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-55" value="有无效果" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="610" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-57" value="不成对" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="470" y="490" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PFJF_Lcr2Q0EvjJkki5j-58" value="成对" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="400" y="550" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="T44RN8Yj9dLgqMPia5QP-3" value="" style="endArrow=classic;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="PFJF_Lcr2Q0EvjJkki5j-6" target="PFJF_Lcr2Q0EvjJkki5j-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="470" as="sourcePoint" />
+            <mxPoint x="330" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T44RN8Yj9dLgqMPia5QP-4" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;抽牌&lt;/font&gt;" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" connectable="0" vertex="1" parent="T44RN8Yj9dLgqMPia5QP-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-95" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

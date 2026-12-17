@@ -10,7 +10,7 @@
     - UniTask：用于编写异步处理的代码
     - DoTween：用于控制游戏中播放的动画（Live2D之外的部分）
     - InputSystem：用于制作关于用户操作的基底
-    - CRIWare Unity Plugin：负责游戏中声音相关的功能
+    - CRIWare Unity Plugin：负责游戏中声音相关的功能 **※目前的CRI插件对Unity6.7的支持不完善，为了解决它我手动修改了插件代码。for your information.**
 
 ### 开发目的、方向
 - 作为小体量，完成度高的求职作品而开发
@@ -26,27 +26,40 @@
 ## 各种路径
 ---
 - 文档
-    C:\zhang\workspaces_unity\OldMaidenZ\Codex\docs
+    Codex\docs
 - Unity项目
-    C:\zhang\workspaces_unity\OldMaidenZ
+    [项目主目录]
     - 脚本文件
-        C:\zhang\workspaces_unity\OldMaidenZ\Assets\Scripts
+        Assets\Scripts
     - Scene文件
-        C:\zhang\workspaces_unity\OldMaidenZ\Assets\Scenes
+        Assets\Scenes
     - 设定文件
-        C:\zhang\workspaces_unity\OldMaidenZ\Assets\Settings
+        Assets\Settings
     - 图片等素材
-        C:\zhang\workspaces_unity\OldMaidenZ\Assets\Arts
+        Assets\Arts
     - 声音素材
-        C:\zhang\workspaces_unity\OldMaidenZ\Assets\Sound
+        Assets\Sound
 
 ## Agent的行为规范
 ---
+### 对项目的操作
 - 这个项目改为以vibe coding为主要开发方式。请按照下面的流程来进行：用户做出指示 -> Agent尝试制定计划，如果信息不足则对用户提问，直到信息足够 -> Agent给出计划，用户查看计划并修改，直到用户拍板，做出指示 -> Agent接到指示开工。
 - 如果没有接到明确的指示，请不要修改任何文件。当遇到需要修改文件的任务时，请先做一个规划，说明要做什么修改，让用户查看并指示。
-- 如果没有接到明确的指示，请不要自动执行任何测试，也不要生成关于测试的文件。只需对代码进行静态检查，保证编译成功即可。
 - 除`开发环境`中列出的库以外，避免引入其他的库。如果遇到现有库无法实现，必须引入的情况，请先询问用户。
 - 目前还没有使用AI制作游戏内素材的需求。除非用户明确指示，否则不要自己制作素材。如果遇到需要使用临时素材或素材不足等情况，请先询问用户。
+- Unity Editor 中的场景配置、Prefab制作、组件挂载等操作，优先由Agent编写辅助工具，由用户在Editor中执行。
+- 未经明确许可，不直接编辑已有的.unity、.prefab、.meta文件。
+- 允许使用Unity自带的UI组件、纯色图片等搭建临时功能界面。
+- 未经明确指示，不自行生成游戏内美术、声音等素材。
+
+### 测试与检查
+- 如果没有接到明确的指示，请不要自动执行包括PlayMode的任何测试，也不要生成测试的文件。只需对代码进行静态检查，以及不启动游戏的编译检查即可。
+
+### git操作
+- 开发分支为`dev`，每个开发阶段创建一个新的分支比如`feature/xxx`，检验OK后merge到`dev`里。
+- 开发阶段的区分交给你来判断。
+- 请不要自动提交。在提交之前请先把提交对象列出来，等待用户做出提交的指示。
+- 修改`.gitignore`、回退、覆盖、删除等其他操作和上述相同，请先列出操作内容和操作对象，等用户查看后作出指示。
 
 ## 代码规范
 ---

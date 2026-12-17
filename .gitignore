@@ -94,11 +94,6 @@ crashlytics-build.properties
 /[Aa]ssets/Addressables_Temp.meta
 /[Aa]ssets/StreamingAssets/aa/
 /[Aa]ssets/StreamingAssets/aa.meta
-/Assets/Sound/
-/Assets/Arts/
-/Assets/Sound.meta
-/Assets/Arts.meta
-
 /ServerData/
 
 # Android Gradle generated files
@@ -118,16 +113,21 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
-Assets/Live2D/
-Assets/Live2D.meta
-Assets/TutorialInfo/
-Assets/TutorialInfo.meta
-Assets/Readme.asset
-Assets/Readme.asset.meta
-Assets/CRIMW/CriWare/Editor/CriWareBuildPreprocessor.cs.meta
-Assets/CRIMW/
-Assets/Plugins/Demigiant/
-Assets/CRIMW.meta
-Assets/Plugins/Demigiant.meta
-Assets/Resources/DOTweenSettings.asset
-Assets/Resources/DOTweenSettings.asset.meta
+
+# manually added
+/Assets/Sound/
+/Assets/Arts/
+/Assets/Sound.meta
+/Assets/Arts.meta
+/Assets/Live2D/
+/Assets/Live2D.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+/Assets/CRIMW/
+/Assets/Plugins/Demigiant/
+/Assets/CRIMW.meta
+/Assets/Plugins/Demigiant.meta
+**/.$*.drawio.bkp
+**/.$*.drawio.dtmp
